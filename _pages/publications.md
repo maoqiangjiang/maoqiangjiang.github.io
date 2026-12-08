@@ -57,8 +57,12 @@ https://scholar.google.com/citations?hl=en&user=cnXsZBEAAAAJ
 
  - **3D Numerical Simulation of Liquid Hydrogen Tank Evaporation under Sloshing Conditions during Ship Transportation**  
   Wei Tao, **Maoqiang Jiang***  
-  *2026* Prepared  
+  *International Journal of Hydrogen Energy, 2027* Prepared  
 
+ - **Effects of Interlayer Pressure Distribution on Heat Leak Prediction in Multilayer Insulation of Liquid Hydrogen Tank Containers**  
+  Linfeng Wan, **Maoqiang Jiang***  
+  *International Journal of Hydrogen Energy, 2027* Prepared
+   
  - **Effects of leakage location and direction on hydrogen dispersion and post-leakage decay in a confined ship compartment: An experimental study**  
   Dingran Zhang, Gesheng Li, Bo Qiu, Llijian Chen, Di Hou, Zunhua Zhang, **Maoqiang Jiang***  
   *International Journal of Hydrogen Energy, 2026* Under Review   
@@ -74,11 +78,15 @@ https://scholar.google.com/citations?hl=en&user=cnXsZBEAAAAJ
  - **Leakage behavior and self-similarity of underexpanded hydrogen jets from cryogenic to high-temperature conditions**  
   Xinqin Gan, Dingran Zhang, **Maoqiang Jiang***  
  *Journal of Energy Storage, 2026* Under Review  
-  
-- **Hydrogen and Water Effects on Carbon Adsorption, Migration, and Dimer Formation on Cu and Ni Surfaces: Insights into Graphene Growth Mechanisms**  
-  Minxin Li, **Maoqiang Jiang**, ..., Zunhua Zhang, Gesheng Li  
-  *Applied Surface Science, 2026* In Press  
 
+- **规模化液氢海上运输的关键科学问题与技术挑战**  
+   **江茂强***, 向羽，喻奥，魏蔚，张尊华    
+  *科学通报, 2027, Prepared*
+
+- **液氢蒸发自增压预测国产智能软件CryoBoost开发**  
+   马涛，**江茂强***    
+  *压力容器, 2027, Prepared*
+  
 - **液氢罐箱绝热结构的传热性能分析及其优化**  
    万林峰，**江茂强***  
   *压力容器, 2026, In Press*
@@ -102,7 +110,12 @@ https://scholar.google.com/citations?hl=en&user=cnXsZBEAAAAJ
   https://doi.org/10.1063/5.0317278
 
 **Hydrogen energy and safety**
-  
+
+- **Hydrogen and Water Effects on Carbon Adsorption, Migration, and Dimer Formation on Cu and Ni Surfaces: Insights into Graphene Growth Mechanisms**  
+  Minxin Li, **Maoqiang Jiang**, ..., Zunhua Zhang, Gesheng Li  
+  *Applied Surface Science, 2026, 753: 168381* 
+  https://doi.org/10.1016/j.apsusc.2026.168381
+
 - **Evolution characteristics and prediction models of hydrogen leakage in the compartment under ship-motion conditions**  
   Dingran Zhang, Gesheng Li, **Maoqiang Jiang***  
   *International Journal of Hydrogen Energy, 2026, 243: 155616*  
