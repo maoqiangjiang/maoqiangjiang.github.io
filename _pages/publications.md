@@ -14,32 +14,44 @@ https://scholar.google.com/citations?hl=en&user=cnXsZBEAAAAJ
 **CFD and particle-laden flows**
 
  - **The flow past a large ellipsoidal particle at high-Reynolds-number**  
-  **Maoqiang Jiang***, Jiarui Li, Zunhua Zhang  
-  *2026* Prepared
+  **Maoqiang Jiang***, Jiayuan Han, Zhuyuan Liu, Zunhua Zhang  
+  *Journal of FLuid Mechanics, 2027* Prepared
 
-  - **The settling of a single large particle near a wall with turbulent wakes**  
+ - **Unified physics-informed machine learning of drag, lift and pitching torque for spheroidal particles: From prolate to oblate shapes**  
+  Jiarui Li, Jiayuan Han,  Zhuyuan Liu, Zunhua Zhang, **Maoqiang Jiang***  
+  *International Journal of Multiphase Flow, 2027* Prepared
+   
+ - **The settling of a single large particle near a wall with turbulent wakes**  
   Xinyu Cui, Jiayuan Han, **Maoqiang Jiang***  
-  *Physics of Fluids, 2026* Prepared
+  *Physics of Fluids, 2027* Prepared
 
  - **Side-by-side settling of two large particles with turbulent wakes**  
   **Maoqiang Jiang***, Jiayuan Han, Sen Yang, Zunhua Zhang, Zhaohui Liu   
-  *Physics of Fluids, 2026* Prepared
+  *Physics of Fluids, 2027* Prepared
   
-- **Wall-modeled immersed boundary-cumulant Lattice Boltzmann method for high fidelity simulation of turbulent particle-laden flows**  
+- **Transition-aware multiscale modelling for coarse-grid simulations of high-Reynolds-number turbulent flows**  
   **Maoqiang Jiang***, Jingyu Zeng, Zunhua Zhang, Zhaohui Liu  
-  *Journal of Computational Physics, 2026* Prepared
+  *Nature Computational Science, 2027* Prepared
 
- - **Revisiting drag force model for particle assemblies and a new model for Reynolds number up to 10000**  
-  Jingyu Zeng, Zunhua Zhang, Zhaohui Liu, **Maoqiang Jiang***  
-  *Physical Review Fluids, 2026* Under Review
+- **Density ratio induced transitions in the dynamics and microstructure of sedimenting suspensions**  
+  **Maoqiang Jiang***, **Zhaohui Liu***   
+  *Journal of FLuid Mechanics, 2026* Under Review
+  
+- **Spacing-controlled instability pathways and symmetry breaking in the wakes of tandem prolate spheroids**  
+  Yunhui Zhang, Haiwen Ge, Hao Jing, **Maoqiang Jiang***, Zhaohui Yao, **Xinguang Cui***   
+  *Journal of FLuid Mechanics, 2026* Under Review
+  
+- **Effects of high particle–fluid density ratios on particle clustering structure in settling suspensions**  
+  Zhaoyi Tan, Qianyun Chen, **Jing Li***, Yuchen Wu, Yixiang Qin, Mingzhe Cheng, Zhaohui Liu, **Maoqiang Jiang**  
+  *International Journal of Multiphase Flow, 2026* Under Review
+
+ - **Particle-resolved investigation of drag in random sphere assemblies at high Reynolds numbers**  
+  Jingyu Zeng, **Maoqiang Jiang***  
+  *International Journal of Multiphase Flow, 2026* Under Review
 
  - **Transient settling-speed decline and nonplanar lateral motion of a freely settling sphere at high Reynolds numbers**  
   Jiayuan Han, Jingyu Zeng, Zunhua Zhang, **Maoqiang Jiang***  
   *Physical Review Fluids, 2026* Under Review
-
-- **高速可压缩气固欠膨胀射流研究进展**  
-   **江茂强***  
-  *中国粉体技术, 2026, Under Review*
 
 **Hydrogen energy and safety**
 
@@ -47,12 +59,12 @@ https://scholar.google.com/citations?hl=en&user=cnXsZBEAAAAJ
   Wei Tao, **Maoqiang Jiang***  
   *2026* Prepared  
 
- - **Experimental Study on the Characteristics of Hydrogen Leakage and Diffusion in Confined Spaces of Ship Engine Rooms**  
-  Dingran Zhang, Gesheng Li, **Maoqiang Jiang***  
+ - **Effects of leakage location and direction on hydrogen dispersion and post-leakage decay in a confined ship compartment: An experimental study**  
+  Dingran Zhang, Gesheng Li, Bo Qiu, Llijian Chen, Di Hou, Zunhua Zhang, **Maoqiang Jiang***  
   *International Journal of Hydrogen Energy, 2026* Under Review   
    
- - **Hydrogen Flame Behavior and Overpressure Characteristics in Ship Cabins**  
-  Dingran Zhang, Gesheng Li, **Maoqiang Jiang***  
+ - **Effects of leakage and ignition conditions on hydrogen flame evolution and overpressure in a confined ship compartment**  
+  Dingran Zhang, Gesheng Li, Zunhua Zhang, **Maoqiang Jiang***  
   *International Journal of Hydrogen Energy, 2026* Under Review  
 
  - **Multiphase Flow Characteristics and Diffusion of Liquid Hydrogen under Ship Motion: A CFD Study**  
@@ -67,14 +79,13 @@ https://scholar.google.com/citations?hl=en&user=cnXsZBEAAAAJ
   Minxin Li, **Maoqiang Jiang**, ..., Zunhua Zhang, Gesheng Li  
   *Applied Surface Science, 2026* In Press  
 
-- **径向非均匀层间压力对液氢罐箱变密度多层绝热结构传热性能的影响**  
-   万林峰，周梦妮，**江茂强***  
-  *压力容器, 2026, Prepared*
+- **液氢罐箱绝热结构的传热性能分析及其优化**  
+   万林峰，**江茂强***  
+  *压力容器, 2026, In Press*
 
 - **舱室内大规模锂离子电池火灾特性的数值模拟研究**  
    常皓翔，李格升，周梦妮，张尊华，**江茂强***  
   *安全与环境学报, 2026, Under Review*
-
 
   ## 2026
 
