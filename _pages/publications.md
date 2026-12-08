@@ -113,7 +113,7 @@ https://scholar.google.com/citations?hl=en&user=cnXsZBEAAAAJ
 
 - **Hydrogen and Water Effects on Carbon Adsorption, Migration, and Dimer Formation on Cu and Ni Surfaces: Insights into Graphene Growth Mechanisms**  
   Minxin Li, **Maoqiang Jiang**, ..., Zunhua Zhang, Gesheng Li  
-  *Applied Surface Science, 2026, 753: 168381* 
+  *Applied Surface Science, 2026, 753: 168381*   
   https://doi.org/10.1016/j.apsusc.2026.168381
 
 - **Evolution characteristics and prediction models of hydrogen leakage in the compartment under ship-motion conditions**  
